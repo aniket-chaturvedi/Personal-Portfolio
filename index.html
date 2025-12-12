@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aniket Chaturvedi | Web Developer & Data Analyst</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body class="bg-gray-50 font-sans antialiased text-gray-900 dark:bg-gray-900 dark:text-gray-100">
+    <!-- Header/Navigation -->
+    <header class="fixed w-full bg-white shadow-sm z-50 dark:bg-gray-800 dark:shadow-gray-900/50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold gradient-text">Aniket Chaturvedi</a>
+                
+                <nav class="hidden md:block">
+                    <ul class="flex space-x-8">
+                        <li><a href="#home" class="nav-link active-nav text-gray-800 hover:text-blue-600 dark:text-gray-200 dark:hover:text-blue-400">Home</a></li>
+                        <li><a href="#about" class="nav-link text-gray-800 hover:text-blue-600 dark:text-gray-200 dark:hover:text-blue-400">About</a></li>
+                        <li><a href="#skills" class="nav-link text-gray-800 hover:text-blue-600 dark:text-gray-200 dark:hover:text-blue-400">Skills</a></li>
+                        <li><a href="#projects" class="nav-link text-gray-800 hover:text-blue-600 dark:text-gray-200 dark:hover:text-blue-400">Projects</a></li>
+                        <li><a href="#contact" class="nav-link text-gray-800 hover:text-blue-600 dark:text-gray-200 dark:hover:text-blue-400">Contact</a></li>
+                    </ul>
+                </nav>
+                
+               
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-4 px-6 shadow-lg dark:bg-gray-800">
+            <ul class="space-y-4">
+                <li><a href="#home" class="block text-gray-800 hover:text-blue-600 dark:text-gray-200 dark:hover:text-blue-400">Home</a></li>
+                <li><a href="#about" class="block text-gray-800 hover:text-blue-600 dark:text-gray-200 dark:hover:text-blue-400">About</a></li>
+                <li><a href="#skills" class="block text-gray-800 hover:text-blue-600 dark:text-gray-200 dark:hover:text-blue-400">Skills</a></li>
+                <li><a href="#projects" class="block text-gray-800 hover:text-blue-600 dark:text-gray-200 dark:hover:text-blue-400">Projects</a></li>
+                <li><a href="#contact" class="block text-gray-800 hover:text-blue-600 dark:text-gray-200 dark:hover:text-blue-400">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-6">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0 fade-in">
+                    <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4 dark:text-gray-100">Hi, I'm <span class="gradient-text">Aniket Chaturvedi</span></h1>
+                    <h2 class="text-2xl md:text-3xl text-gray-600 mb-6 dark:text-gray-300">Web Developer | Data Analyst | Canva Designer</h2>
+                    <p class="text-gray-600 mb-8 text-lg dark:text-gray-400">I create beautiful, functional websites and provide data-driven insights to help businesses grow.</p>
+                    <div class="flex flex-wrap space-x-4 space-y-4 md:space-y-0">
+                        <a href="#contact" class="bg-gradient-to-r from-blue-500 to-purple-600 text-white px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transition duration-300">Hire Me</a>
+                        <a href="#projects" class="border border-blue-500 text-blue-500 px-6 py-3 rounded-lg hover:bg-blue-50 dark:hover:bg-gray-800 transition duration-300 dark:border-blue-400 dark:text-blue-400">View Work</a>
+                        <a href="Aniket_Resume_New.pdf" download class="border border-purple-500 text-purple-500 px-6 py-3 rounded-lg hover:bg-purple-50 dark:hover:bg-gray-800 transition duration-300 dark:border-purple-400 dark:text-purple-400">Download Resume</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center fade-in delay-1">
+                    <div class="relative">
+                        <div class="w-64 h-64 md:w-80 md:h-80 bg-gradient-to-r from-blue-100 to-purple-100 rounded-full overflow-hidden shadow-xl dark:from-blue-900 dark:to-purple-900">
+                            <!-- Placeholder for profile image -->
+                           <img src="profileimage.png" alt="Aniket Chaturvedi" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-4 -right-4 bg-white p-4 rounded-lg shadow-lg dark:bg-gray-800">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-3 dark:bg-blue-900">
+                                    <i class="fas fa-code text-blue-500"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-gray-800 dark:text-gray-100">4+ Projects</p>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400">Completed</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-gray-100 dark:bg-gray-800">
+        <div class="container mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 dark:text-gray-100">About <span class="gradient-text">Me</span></h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center fade-in delay-1">
+                    <div class="w-64 h-64 bg-gradient-to-r from-blue-100 to-purple-100 shadow-lg overflow-hidden shadow-xl dark:from-blue-900 dark:to-purple-900">
+                        <!-- Placeholder for about image -->
+                        <img src="profileimage.png" alt="Aniket Chaturvedi" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                
+                <div class="md:w-2/3 md:pl-12 fade-in delay-2">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4 dark:text-gray-100">Who am I?</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed dark:text-gray-400">
+                        I'm Aniket Chaturvedi, a passionate web developer and data analyst with expertise in creating modern websites and extracting valuable insights from data. With a strong foundation in both technical and analytical skills, I help businesses establish their online presence and make data-driven decisions.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <div class="flex items-center mb-3">
+                                <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mr-4 dark:bg-blue-900">
+                                    <i class="fas fa-laptop-code text-blue-500"></i>
+                                </div>
+                                <h4 class="font-bold text-gray-800 dark:text-gray-100">Web Development</h4>
+                            </div>
+                            <p class="text-gray-600 text-sm dark:text-gray-400">Creating responsive, user-friendly websites using modern technologies.</p>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <div class="flex items-center mb-3">
+                                <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center mr-4 dark:bg-purple-900">
+                                    <i class="fas fa-chart-line text-purple-500"></i>
+                                </div>
+                                <h4 class="font-bold text-gray-800 dark:text-gray-100">Data Analysis</h4>
+                            </div>
+                            <p class="text-gray-600 text-sm dark:text-gray-400">Transforming raw data into actionable insights for business growth.</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="inline-block bg-blue-500 text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition duration-300">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6">
+        <div class="container mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 dark:text-gray-100">My Technical <span class="gradient-text">Skills</span></h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto"></div>
+            </div>
+            
+            <div class="space-y-12">
+                <!-- Languages -->
+                <div class="fade-in delay-1">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center dark:text-gray-100">Languages</h3>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6">
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">Python</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">C</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="Javascript" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">Javascript</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">C++</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">HTML</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">CSS</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Frameworks -->
+                <div class="fade-in delay-2">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center dark:text-gray-100">Frameworks</h3>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">Pandas</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="Numpy" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">Numpy</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">Matplotlib</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="ScikitLearn" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">ScikitLearn</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tools -->
+                <div class="fade-in delay-3">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center dark:text-gray-100">Tools</h3>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-7 gap-6">
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="PowerBI" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">PowerBI</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Microsoft_Office_Excel_%282019%E2%80%93present%29.svg" alt="Excel" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">Excel</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Microsoft_Office_PowerPoint_%282019%E2%80%93present%29.svg" alt="PowerPoint" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">PowerPoint</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">MySQL</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">Bootstrap</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">Git</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="Github" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">Github</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition duration-300 card-hover dark:bg-gray-700">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter Notebook" class="w-16 h-16 mb-2">
+                            <p class="text-gray-800 dark:text-gray-100">Jupyter Notebook</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6 bg-gray-100 dark:bg-gray-800">
+        <div class="container mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 dark:text-gray-100">My <span class="gradient-text">Projects</span></h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1: Diwali Sales Analysis -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300 card-hover fade-in delay-1 dark:bg-gray-700">
+                    <div class="h-49 bg-gradient-to-r from-purple-200 to-pink-200 flex items-center justify-center dark:from-purple-900 dark:to-pink-900">
+                       <!--<i class="fas fa-chart-pie text-6xl text-purple-500"></i>-->
+                        <img src="https://media.gettyimages.com/id/1276689268/photo/young-woman-diwali-celebrate-stock-photo.jpg?s=612x612&w=0&k=20&c=7Zv7aZ8mMHw3KAZVQjdK4R-DHpzOvxIPzdBW6AoTNrI=" alt="diwaliSales">
+                    </div> 
+                    
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2 dark:text-gray-100">Diwali Sales Analysis using EDA</h3>
+                        <p class="text-gray-600 mb-4 dark:text-gray-400">This project analyzes sales data during the Diwali festival to uncover trends, patterns, and insights. It focuses on understanding customer purchasing behavior, product performance, and other key metrics.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full dark:bg-purple-900 dark:text-purple-300">Python</span>
+                            <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full dark:bg-purple-900 dark:text-purple-300">Pandas</span>
+                            <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full dark:bg-purple-900 dark:text-purple-300">NumPy</span>
+                            <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full dark:bg-purple-900 dark:text-purple-300">Matplotlib</span>
+                            <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full dark:bg-purple-900 dark:text-purple-300">Seaborn</span>
+                        </div>
+                        <a href="https://github.com/aniket-chaturvedi/Diwali_Sales_Analysis" class="text-purple-500 hover:text-purple-700 font-medium dark:text-purple-400 dark:hover:text-purple-300">View Project →</a>
+                    </div>
+                </div>
+                
+                <!-- Project 2: Real Time Stock Prediction -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300 card-hover fade-in delay-2 dark:bg-gray-700">
+                    <div class="h-49 bg-gradient-to-r from-blue-200 to-purple-200 flex items-center justify-center dark:from-blue-900 dark:to-purple-900">
+                        <img src="https://media.gettyimages.com/id/2112329817/photo/global-stock-market-chart-and-trading-board.jpg?s=612x612&w=0&k=20&c=-LNfYvGCU6dNHFHvlIRudLfiv9Wctmm-zM9N5alKb5U=" alt="Stock Prediction">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2 dark:text-gray-100">Real Time Stock Prediction Using LSTM Model</h3>
+                        <p class="text-gray-600 mb-4 dark:text-gray-400">A real-time stock price prediction web application built using LSTM neural networks and Streamlit. Predicts future stock prices based on historical data with K-Fold Cross Validation.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full dark:bg-blue-900 dark:text-blue-300">Python</span>
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full dark:bg-blue-900 dark:text-blue-300">TensorFlow</span>
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full dark:bg-blue-900 dark:text-blue-300">Keras</span>
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full dark:bg-blue-900 dark:text-blue-300">Streamlit</span>
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full dark:bg-blue-900 dark:text-blue-300">Pandas</span>
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full dark:bg-blue-900 dark:text-blue-300">NumPy</span>
+                        </div>
+                        <a href="https://github.com/aniket-chaturvedi/realtime-stock-predictions-using-LSTM-model" class="text-blue-500 hover:text-blue-700 font-medium dark:text-blue-400 dark:hover:text-blue-300">View Project →</a>
+                    </div>
+                </div>
+                
+                <!-- Project 3: Guess The Number -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300 card-hover fade-in delay-3 dark:bg-gray-700">
+                    <div class="h-49 bg-gradient-to-r from-green-200 to-teal-200 flex items-center justify-center dark:from-green-900 dark:to-teal-900">
+                        <img src="https://t3.ftcdn.net/jpg/01/33/95/84/360_F_133958424_WTVltQHrUuuJkcmttYv0P102CRfVEyBb.jpg" alt="Guessthenumber">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2 dark:text-gray-100">Guess The Number Using Python</h3>
+                        <p class="text-gray-600 mb-4 dark:text-gray-400">A simple game-based program in Python where the user guesses a number. If it matches the randomly generated number, you win; otherwise, you lose.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full dark:bg-green-900 dark:text-green-300">Python</span>
+                        </div>
+                        <a href="https://github.com/aniket-chaturvedi/guess_the_number" class="text-green-500 hover:text-green-700 font-medium dark:text-green-400 dark:hover:text-green-300">View Project →</a>
+                    </div>
+                </div>
+                
+                <!-- Project 4: Random Password Generator -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300 card-hover fade-in delay-4 dark:bg-gray-700">
+                    <div class="h-49 bg-gradient-to-r from-pink-200 to-red-200 flex items-center justify-center dark:from-pink-900 dark:to-red-900">
+                        <img src="https://media.istockphoto.com/id/1401555201/photo/weak-password-words-on-the-screen-in-the-dark.jpg?s=612x612&w=0&k=20&c=zwD3wXz5fBNCXCULLMTfsYbi9vtoPnMrvCfHG1KuatE=" alt="password-generator">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2 dark:text-gray-100">Random Password Generator</h3>
+                        <p class="text-gray-600 mb-4 dark:text-gray-400">A static web app built with HTML, CSS, and JavaScript to generate strong, unique passwords with customizable options like length, characters, and symbols.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-pink-100 text-pink-800 text-xs px-3 py-1 rounded-full dark:bg-pink-900 dark:text-pink-300">HTML</span>
+                            <span class="bg-pink-100 text-pink-800 text-xs px-3 py-1 rounded-full dark:bg-pink-900 dark:text-pink-300">CSS</span>
+                            <span class="bg-pink-100 text-pink-800 text-xs px-3 py-1 rounded-full dark:bg-pink-900 dark:text-pink-300">JavaScript</span>
+                            <span class="bg-pink-100 text-pink-800 text-xs px-3 py-1 rounded-full dark:bg-pink-900 dark:text-pink-300">Tailwind CSS</span>
+                        </div>
+                        <a href="https://github.com/aniket-chaturvedi/password-generator" class="text-pink-500 hover:text-pink-700 font-medium dark:text-pink-400 dark:hover:text-pink-300 mr-4">GitHub →</a>
+                        <a href="https://aniket-chaturvedi.github.io/password-generator/" class="text-pink-500 hover:text-pink-700 font-medium dark:text-pink-400 dark:hover:text-pink-300">Live Demo →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12 fade-in delay-4">
+                <a href="#" class="inline-block bg-gradient-to-r from-blue-500 to-purple-600 text-white px-6 py-3 rounded-lg hover:shadow-lg transition duration-300">
+                    View All Projects
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6">
+        <div class="container mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 dark:text-gray-100">Get In <span class="gradient-text">Touch</span></h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2 fade-in delay-1">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 dark:text-gray-100">Contact Information</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4 dark:bg-blue-900">
+                                <i class="fas fa-envelope text-blue-500"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1 dark:text-gray-100">Email</h4>
+                                <p class="text-gray-600 dark:text-gray-400">aniketchaturvedi1993@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mr-4 dark:bg-purple-900">
+                                <i class="fas fa-phone-alt text-purple-500"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1 dark:text-gray-100">Phone</h4>
+                                <p class="text-gray-600 dark:text-gray-400">+91 77068 66918</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4 dark:bg-green-900">
+                                <i class="fas fa-map-marker-alt text-green-500"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1 dark:text-gray-100">Location</h4>
+                                <p class="text-gray-600 dark:text-gray-400">Roorkee, India</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="font-bold text-gray-800 mb-4 dark:text-gray-100">Follow Me</h4>
+                        <div class="flex space-x-4">
+                            <a href="https://www.linkedin.com/in/aniket-chaturvedi-775361230/" class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-500 hover:bg-blue-500 hover:text-white transition duration-300 dark:bg-blue-900">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://github.com/aniket-chaturvedi" class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center text-purple-500 hover:bg-purple-500 hover:text-white transition duration-300 dark:bg-purple-900">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.instagram.com/iamaniketchaturvedi/" class="w-10 h-10 bg-pink-100 rounded-full flex items-center justify-center text-pink-500 hover:bg-pink-500 hover:text-white transition duration-300 dark:bg-pink-900">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-500 hover:bg-blue-500 hover:text-white transition duration-300 dark:bg-blue-900">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 fade-in delay-2">
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-gray-700 font-medium mb-2 dark:text-gray-300">Your Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition duration-300 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-100">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 font-medium mb-2 dark:text-gray-300">Your Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition duration-300 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-100">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-gray-700 font-medium mb-2 dark:text-gray-300">Subject</label>
+                            <input type="text" id="subject" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition duration-300 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-100">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 font-medium mb-2 dark:text-gray-300">Message</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition duration-300 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-100"></textarea>
+                        </div>
+                        <button type="submit" class="bg-gradient-to-r from-blue-500 to-purple-600 text-white px-6 py-3 rounded-lg hover:shadow-lg transition duration-300 w-full">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-6">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#" class="text-2xl font-bold gradient-text">Aniket Chaturvedi</a>
+                    <p class="text-gray-400 mt-2">Web Developer | Data Analyst | Canva Designer</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-linkedin-in text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-github text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Aniket Chaturvedi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
